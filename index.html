@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card-container">
+        <div class="card" id="card">
+
+            
+            <div class="front">
+                <div class="card-number" id="cardNumber"></div>
+
+                <div class="card-holder">
+                    <span>Card Name</span>
+                    <div id="cardHolder">NAME</div>
+                </div>
+
+                <div class="expiry">
+                    <span>Expires</span>
+                    <div id="cardExpiry">MM/YY</div>
+                </div>
+            </div>
+
+            
+            <div class="back">
+                <div class="cvv-box" id="cardCvv"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Form -->
+    <form id="paymentForm">
+        <input type="text" id="number" placeholder="Card Number" maxlength="16">
+        <input type="text" id="holder" placeholder="Card Holder Name">
+        <input type="text" id="expiry" placeholder="MM/YY" maxlength="5">
+        <input type="text" id="cvv" placeholder="CVV" maxlength="3">
+        <button type="submit">Pay</button>
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
